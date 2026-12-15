@@ -62,7 +62,7 @@ Runs on +/- 24V
 Go here to download schematics and service/user manual :
 wbsps.kuzub.com/PDFs/M497-Dual-Master-Module.pdf
 
-![M497 - Dual Master Module - 16766989 - 01.jpg](<M497 - Dual Master Module - 16766989 - 01.jpg>)
-![M497 - Dual Master Module - 16766989 - 02.jpg](<M497 - Dual Master Module - 16766989 - 02.jpg>)
-![M497 - Dual Master Module - 16766989 - 03.jpg](<M497 - Dual Master Module - 16766989 - 03.jpg>)
-![M497 - Dual Master Module - 16766989 - 04.jpg](<M497 - Dual Master Module - 16766989 - 04.jpg>)
+![M497 - Dual Master Module - 16766989 - 01.jpg](<16766989 - 01.jpg>)
+![M497 - Dual Master Module - 16766989 - 02.jpg](<16766989 - 02.jpg>)
+![M497 - Dual Master Module - 16766989 - 03.jpg](<16766989 - 03.jpg>)
+![M497 - Dual Master Module - 16766989 - 04.jpg](<16766989 - 04.jpg>)
