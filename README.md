@@ -18,6 +18,8 @@ Ward-Beck Systems M497, 1978|11. Wiki page: [M497 on WBSps.ca](https://wardbecks
 
 **For sale:** [4 listings](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
 
+**Rumblings from the factory:** [11 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1978 - M497 - Dual-Master-Module.pdf](MANUALS/1978%20-%20M497%20-%20Dual-Master-Module.pdf) page 5 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
