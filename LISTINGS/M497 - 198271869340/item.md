@@ -20,6 +20,13 @@ _Vintage Ward Beck WBS M497 Broadcast Audio Module PGM 1 L/R Program Board 7-113
 | 2026|59-05-02 | 48.00 USD | SOLD |
 | 2026|59-12-14 | 60.00 USD | LIVE |
 | 2026|59-12-14 | 86.29 CAD | LIVE |
+| 2026|59-12-15 | 86.56 CAD | LIVE |
+| 2026|59-12-16 | 86.54 CAD | LIVE |
+| 2026|59-12-17 | 86.90 CAD | LIVE |
+| 2026|59-12-18 | 86.65 CAD | LIVE |
+| 2026|59-12-19 | 86.59 CAD | LIVE |
+| 2026|59-12-22 | 86.24 CAD | LIVE |
+| 2026|59-12-23 | 86.09 CAD | LIVE |
 
 ## Description
 
